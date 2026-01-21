@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pokédex Web App</title>
+    <link href="./styles.css" rel="stylesheet">
+</head>
+<body>
+    <header id="hero_section" class="base">
+        <a href="./index.html" id="logo">
+            <img src="https://cdn2.steamgriddb.com/logo/2318de57feedc586629ff95b76f98c7b.png" width="250px" alt="Pokémon Logo">
+        </a>
+        <section id="display">
+            <div id="text_container">
+                <h2 id="display_name">Select a Pokémon</h2>
+                <p id="pokemon_desc"></p>
+                <ul id="display_type">
+                </ul>
+            </div>
+            <img id="display_image" src="">
+        </section>
+    </header>
+    <form role="search" id="search_bar">
+        <div>
+            <input id="input_bar"  placeholder="Search by name" aria-label="Search Pokemon by name">
+            <button id="search_btn" type="button">Go</button>
+        </div>
+    </form>
+    <section id="cards_container">
+    </section>
+    <nav class="menu">
+        <button id="prev_btn" type="button" aria-label="Previous page"><</button>
+        <div id="pagination-container">
+        </div>
+        <button id="next_btn" type="button" aria-label="Next page">></button>
+    </nav>
+    <script src="./script.js"></script>  
+</body>
+</html>
